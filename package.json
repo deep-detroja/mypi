@@ -1,0 +1,17 @@
+{
+  "name": "mypi",
+  "version": "1.0.0",
+  "description": "A minimal coding agent CLI — Openai+Gemini + Groq, all tools, session management",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx --env-file-if-exists=.env src/index.ts",
+		"start": "node --env-file-if-exists=.env dist/index.js",
+		"build": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
